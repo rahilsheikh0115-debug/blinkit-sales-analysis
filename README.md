@@ -1,10 +1,14 @@
 # 🛒 Blinkit Sales Analysis Dashboard
 
-An interactive sales analysis dashboard built using Python, Streamlit and Pandas.
+An interactive sales analysis dashboard built using Python, Streamlit and Pandas to analyze sales performance and identify meaningful business insights.
 
 ## 🔗 Live Dashboard
 
 [Click here to view the live dashboard](https://rahil-blinkit-sales.streamlit.app)
+
+## 📸 Dashboard Preview
+
+![Blinkit Sales Analysis Dashboard](screenshots/dashboard.png)
 
 ## 📊 Key Features
 
@@ -23,11 +27,21 @@ An interactive sales analysis dashboard built using Python, Streamlit and Pandas
 - Streamlit
 - Pandas
 - OpenPyXL
+- GitHub
 
 ## 🎯 Project Objective
 
-The objective of this project is to analyze Blinkit sales data and identify meaningful business insights using interactive visualizations.
+The objective of this project is to analyze Blinkit sales data, understand sales performance, and identify meaningful business insights using interactive visualizations.
 
-## 👨‍💻 Author
+## 📂 Project Structure
 
-Md Rahil Alam
+```text
+blinkit-sales-analysis/
+├── data/
+│   └── BlinkIT Grocery Data.xlsx
+├── screenshots/
+│   └── dashboard.png
+├── .gitignore
+├── app.py
+├── README.md
+└── requirements.txt
